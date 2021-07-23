@@ -4,7 +4,8 @@
 > Arguments with `[R]` before the name are required and not passing them will cause python to raise an exception.  
 > Arguments with `[D <value>]` before the name have default values that will be used if you do not pass them, But it is not guaranteed there will be no exceptions.  
 > Arguments with `[E <value>]` before the name have default values but the value will cause an exception.  
-> Methods/Properties with [STC <ver>] are subjects to be changed or are depressed and might get removed in the specified version. If no version is specified it means there is no solid plan.  
+> The `STC-<Version>` Methods/Properties are subjects to be changed or are depressed and might get removed in the specified version. If no version is specified it means there is no solid plan.  
+> The `PUO` Methods/Properties are Private use only which you won't need to use yourself, They just exist for other classes to use.
 
 This class is the main class that you need to initialize first.  
 
@@ -37,10 +38,11 @@ database.remove_safty(confirm=True)
 ```
 
 ## connection
-A property of the class which is used by other methods, You will not need to use it yourself.  
-This property is also the SQL connector which makes sure you have a stable connection or it will establish one for you.
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred)  
+A property of the class which is used by other methods. This property is also the SQL connector which makes sure you have a stable connection or it will establish one for you.
 
 ## prepare
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred)  
 A method that is called automatically at the initializing of the database and get the database ready for you to use.
 
 ## cursor
@@ -69,7 +71,8 @@ A method that commits the changes to the server as SQL intended to.
 A method that is a bit simpler to use for initializing the [EasyTable](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable). The arguments are same as what you need for EasyTable initializing except for the database one as it uses the current one.
 
 ## describe_table
-[STC 1.4.0] An advanced method that will get the table columns from the database based on the table provided.
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred) ![[STC-1.4]](https://img.shields.io/badge/STC-1.4-orange)  
+An advanced method that will get the table columns from the database based on the table provided.
 
 Example:
 ```py
