@@ -6,7 +6,7 @@ The first thing you need is [EasyDatabase](https://github.com/Ashengaurd/EasySQL
 
 The second step is defining your table or tables. To define a table first you need to define what columns it will have. You need to define the columns using [EasyColumn](https://github.com/Ashengaurd/EasySQL/wiki/EasyColumn "A small class, But the most important"). You find any information needed on how to define an EasyColumn on the related page. Keep in mind that you need these columns variables both on initializing the table and working with data in it, So make sure you define them globally.  
 **Note:**
-> EasyColumns has a built-in caster that will cast data to their proper format. Integers-based data to int, Floats-based ones to float and etc...
+> EasyColumns has a built-in caster that will cast data to their proper format. Integers-based data to int, Floats-based ones to float, etc...
   
 After defining all the columns, Go ahead and define the [EasyTable](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable "Data manager of the library") using the columns you defined. Have a look at its page as it describes everything you might need.  
 **Note:**  
@@ -19,4 +19,5 @@ After setting the table you can now use it to manage your database.
 To select/get data you can use the [Select](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Select) method of the table as explained there. Also, have a look at [Where Clauses](https://github.com/Ashengaurd/EasySQL/wiki/Where-Clauses) as you need them to specify what data you need.
 
 ### Inserting and updating data
-SQL is a bit annoying based on if data exists or not. EasyTable has 2 basic methods called [Insert](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Insert) and [Update](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Update) that will do the job as SQL intended to, But there is an extra method called [Set](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Set) that will Insert or Update based on if data exists or not.
+SQL is a bit annoying based on if data exists or not. EasyTable has 2 basic methods called [Insert](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Insert) and [Update](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Update) that will do the job as SQL intended to, But there is an extra method called [Set](https://github.com/Ashengaurd/EasySQL/wiki/EasyTable#Set) that will Insert or Update based on if data exists or not.  
+Have a look at related pages and select(!) where(!) it suits you.
