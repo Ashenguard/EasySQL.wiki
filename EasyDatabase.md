@@ -11,11 +11,11 @@ This class is the main class that you need to initialize first.
 
 ## Initializing
 To initialize the class you need to pass the following arguments.  
-* [D "127.0.0.1"] host: The IP of the host you are using.
-* [D 3306] port: The Port of the host you are using.
-* [E None] database: The name of the database you want to connect to.
-* [D "root"] user: The username to log in with
-* [E None] password: The password to log in with
+* [D `"127.0.0.1"`] host: The IP of the host you are using.
+* [D `3306`] port: The Port of the host you are using.
+* [E `None`] database: The name of the database you want to connect to.
+* [D `"root"`] user: The username to log in with
+* [E `None`] password: The password to log in with
 * [O] charset: The encoding your tables will be in, As default, it will ignore the encoding and use what database is already using. You can find all available charsets on [Charsets](https://github.com/Ashengaurd/EasySQL/wiki/Charsets) page
 
 Example:
