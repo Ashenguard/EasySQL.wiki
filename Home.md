@@ -25,7 +25,7 @@ pip install --upgrade git+https://github.com/Ashengaurd/EasySQL.git
 By installing this library following libraries and their dependencies will be installed too.
 > mysql-connector: Which is the basic library for connecting to database
 
-To use the library follow the instructions on [General guide](https://github.com/Ashengaurd/EasySQL/General-Guide "Basic tutorial on how to get started") page
+To use the library follow the instructions on [General guide](https://github.com/Ashengaurd/EasySQL/wiki/General-Guide "Basic tutorial on how to get started") page
 
 ## Links
 Website: *Work in progress*  
