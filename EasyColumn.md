@@ -4,8 +4,8 @@
 > Arguments with `[R]` before the name are required and not passing them will cause python to raise an exception.  
 > Arguments with `[D <value>]` before the name have default values that will be used if you do not pass them, But it is not guaranteed there will be no exceptions.  
 > Arguments with `[E <value>]` before the name have default values but the value will cause an exception.  
-> Methods/Properties with `[STC <version>]` are subjects to be changed or are depressed and might get removed in the specified version. If no version is specified it means there is no solid plan.  
-> Methods/Properties with `[PUO]` are Private use only which you won't need to use yourself, They just exist for other classes to use.
+> The `STC-<Version>` Methods/Properties are subjects to be changed or are depressed and might get removed in the specified version. If no version is specified it means there is no solid plan.  
+> The `PUO` Methods/Properties are Private use only which you won't need to use yourself, They just exist for other classes to use.
 
 ## Initializing
 To initialize the class you need to pass the following arguments:
@@ -17,13 +17,13 @@ To initialize the class you need to pass the following arguments:
 * [O] auto_increment: If the value should increase itself as SQL intended to
 
 ## get_sql
-[PUO]
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred)  
 A method that will provide a SQL syntax based on what is defined.
 
 ## parse
-[PUO]
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred)  
 A method that will arrange the syntax of your variable for SQL commands. 
 
 ## cast
-[PUO]
+![[PUO]](https://img.shields.io/badge/PUO-True-darkred)  
 A method that will cast the value received to a proper format and return it. 
