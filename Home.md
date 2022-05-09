@@ -23,6 +23,6 @@ By installing this library following libraries and their dependencies will be in
 To use the library follow the instructions on [General guide](https://github.com/Ashengaurd/EasySQL/wiki/General-Guide "Basic tutorial on how to get started") page
 
 ## Links
-Website: https://agmdev.xyz/
-Discord: https://discord.agmdev.xyz/ 
-PyPI: https://pypi.org/project/PyEasySQL
+* Website: https://agmdev.xyz/  
+* Discord: https://discord.agmdev.xyz/  
+* PyPI: https://pypi.org/project/PyEasySQL  
